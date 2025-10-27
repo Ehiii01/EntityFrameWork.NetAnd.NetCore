@@ -1,0 +1,1 @@
+# EntityFrameWork.NetAnd.NetCore
